@@ -2970,10 +2970,10 @@ fast-uri@^3.0.0, fast-uri@^3.0.1:
   resolved "https://registry.yarnpkg.com/fast-uri/-/fast-uri-3.0.1.tgz#cddd2eecfc83a71c1be2cc2ef2061331be8a7134"
   integrity sha512-MWipKbbYiYI0UC7cl8m/i/IWTqfC8YXsqjzybjddLsFjStroQzsHXkc73JutMvBiXmOvapk+axIl79ig5t55Bw==
 
-fastify@5.12.8:
-  version "5.12.8"
-  resolved "https://registry.yarnpkg.com/fastify/-/fastify-5.12.8.tgz#1465a8219391618e5201696042c6de0105070a49"
-  integrity sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==
+fastify@5.12.9:
+  version "5.12.9"
+  resolved "https://registry.yarnpkg.com/fastify/-/fastify-5.12.9.tgz#e7e05573b3a2ada421b77de7b11f9566ef2af854"
+  integrity sha512-xyRcl5HTE58OhsiIVJv6spliW8tS8dRkBTrty6C39fFzFE2yx3hh1GFlEajmBTMzI9GPaPRw5M2p6iKy4c9PZg==
   dependencies:
     "@fastify/ajv-compiler" "^4.0.5"
     "@fastify/error" "^4.0.0"
